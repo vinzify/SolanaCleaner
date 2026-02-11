@@ -1,0 +1,11 @@
+node_modules/
+dist/
+wallets/
+rpc_stats.json
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
